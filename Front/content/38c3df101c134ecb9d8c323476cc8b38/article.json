@@ -1,0 +1,12 @@
+{
+  "id": "38c3df101c134ecb9d8c323476cc8b38",
+  "date": "2026-12-06",
+  "title": "【積分マニア必見】カントール関数で積分計算を楽しむ会",
+  "author": "丹野和哉",
+  "icon": "content/38c3df101c134ecb9d8c323476cc8b38/icon.png",
+  "abstract": "積分計算、好きですか？ 今回は、カントール関数と呼ばれる変わった関数を含んだ積分を計算してみます。ほぼ高校数学で読むことができます！",
+  "content": {
+    "type": "pdf",
+    "path": "content/38c3df101c134ecb9d8c323476cc8b38/article.pdf"
+  }
+}
