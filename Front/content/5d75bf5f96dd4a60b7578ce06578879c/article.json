@@ -4,7 +4,7 @@
   "title": "Levy-Steinitzの定理",
   "author": "丸坊",
   "icon": "content/5d75bf5f96dd4a60b7578ce06578879c/icon.png",
-  "abstract": "Expected an attachment with extension: .png",
+  "abstract": "Riemannの再配列定理は高校生でも理解できるような自明な定理なのに対して複素数列への一般化はそれほど明らかでない．有限次元実線形空間への一般化としてLévy-Steinitzの定理があるが，本稿ではこれの(\R^2\simeq\mathbb C)の場合に限って証明する．",
   "content": {
     "type": "pdf",
     "path": "content/5d75bf5f96dd4a60b7578ce06578879c/article.pdf"
