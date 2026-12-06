@@ -1,0 +1,12 @@
+{
+  "id": "b88ac9f691e64d9592e39745866cdf3c",
+  "date": "2026-12-07",
+  "title": "初歩から学ぶ岩澤類数公式",
+  "author": "Kit",
+  "icon": "content/b88ac9f691e64d9592e39745866cdf3c/icon.png",
+  "abstract": "岩澤類数公式を初歩の初歩から行間なしで解説します．",
+  "content": {
+    "type": "external",
+    "url": "https://iwasawa-seminar.netlify.app/iwasawa.pdf"
+  }
+}
