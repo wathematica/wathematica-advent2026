@@ -1,0 +1,12 @@
+{
+  "id": "051aa209f8ab4c52ac5d47a9a935e62d",
+  "date": "2026-12-09",
+  "title": "コンパクトリーマン面の射影埋め込み",
+  "author": "だいち",
+  "icon": "content/051aa209f8ab4c52ac5d47a9a935e62d/icon.png",
+  "abstract": "今回の記事はコンパクトリーマン面が射影空間に埋め込めるということを最短ルートで示すことを目標に書きました。コンパクトリーマン面の理論は本当に綺麗で完成された理論だと思います。ぜひ読んでみてください！",
+  "content": {
+    "type": "pdf",
+    "path": "content/051aa209f8ab4c52ac5d47a9a935e62d/article.pdf"
+  }
+}
