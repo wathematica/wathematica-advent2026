@@ -1,0 +1,12 @@
+{
+  "id": "bb1e38920f9d4319bcc2bfa2efa23361",
+  "date": "2026-12-11",
+  "title": "Bethe仮設法を用いた1次元Hubbard模型の厳密解の導出",
+  "author": "miya",
+  "icon": "content/bb1e38920f9d4319bcc2bfa2efa23361/icon.png",
+  "abstract": "1次元Hubbard模型の厳密解をBethe仮設法という手法を用いて求める話をします。特に、基底状態のエネルギーや電荷・スピン励起について議論します。この手法はさまざまな量子多体系に適用できるので非常に面白いです。筆者は重い電子系にも興味があるので、今度は近藤模型に対してBethe仮設法を適用してみたいです。",
+  "content": {
+    "type": "external",
+    "url": "https://note.com/x3dnvhwa/n/n3ac1335febc2"
+  }
+}
