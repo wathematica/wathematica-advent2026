@@ -1,0 +1,12 @@
+{
+  "id": "863009f48c6f443d9c2761ea682d3a48",
+  "date": "2026-12-13",
+  "title": "やさしい集合論",
+  "author": "k.kamino",
+  "icon": "content/863009f48c6f443d9c2761ea682d3a48/icon.png",
+  "abstract": "抽象度が高く、毎年落単者が続出する集合分野。その分野を頑張って、高校生、中学生が理解できるようにまとめ、懇切丁寧な解説を心がけた。",
+  "content": {
+    "type": "pdf",
+    "path": "content/863009f48c6f443d9c2761ea682d3a48/article.pdf"
+  }
+}
