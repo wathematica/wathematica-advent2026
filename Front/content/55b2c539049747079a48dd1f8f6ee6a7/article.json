@@ -1,0 +1,12 @@
+{
+  "id": "55b2c539049747079a48dd1f8f6ee6a7",
+  "date": "2026-12-15",
+  "title": "空間形の分類：Killing-Hopfの定理",
+  "author": "生ポテト",
+  "icon": "content/55b2c539049747079a48dd1f8f6ee6a7/icon.png",
+  "abstract": "連結，完備，定曲率なRiemann多様体は空間形と呼ばれます．この記事では，空間形の粗めの分類定理として知られるKilling-Hopfの定理の証明を紹介します．",
+  "content": {
+    "type": "external",
+    "url": "https://note.com/namapotato_3157/n/nea316db88bf3?app_launch=false"
+  }
+}
