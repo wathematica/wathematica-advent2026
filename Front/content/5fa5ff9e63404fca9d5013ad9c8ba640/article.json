@@ -1,0 +1,12 @@
+{
+  "id": "5fa5ff9e63404fca9d5013ad9c8ba640",
+  "date": "2026-12-18",
+  "title": "モスクワ空間のノート",
+  "author": "川",
+  "icon": "content/5fa5ff9e63404fca9d5013ad9c8ba640/icon.png",
+  "abstract": "A.V.Arhangel'skiiの位相空間論の研究に登場する、モスクワ空間と呼ばれるクラスの位相空間の基礎事項を紹介します。\n位相群の完備化への応用例も併せて紹介します。",
+  "content": {
+    "type": "pdf",
+    "path": "content/5fa5ff9e63404fca9d5013ad9c8ba640/article.pdf"
+  }
+}
