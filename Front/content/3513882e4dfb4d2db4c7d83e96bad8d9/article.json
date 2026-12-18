@@ -1,0 +1,12 @@
+{
+  "id": "3513882e4dfb4d2db4c7d83e96bad8d9",
+  "date": "2026-12-20",
+  "title": "深層学習と情報幾何",
+  "author": "はると",
+  "icon": "content/3513882e4dfb4d2db4c7d83e96bad8d9/icon.png",
+  "abstract": "昨今生成AIで話題になっている深層学習において,幾何学的に考えるモチベーションをニューラルネットワークを例に考えてみましょう",
+  "content": {
+    "type": "pdf",
+    "path": "content/3513882e4dfb4d2db4c7d83e96bad8d9/article.pdf"
+  }
+}
